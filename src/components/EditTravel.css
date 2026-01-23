@@ -1,0 +1,20 @@
+.edit-travel {
+  max-width: 500px;
+  margin: 40px auto;
+}
+
+.edit-travel form {
+  display: flex;
+  flex-direction: column;
+}
+
+.edit-travel input,
+.edit-travel textarea {
+  margin-bottom: 12px;
+  padding: 8px;
+}
+
+.edit-travel button {
+  padding: 10px;
+  cursor: pointer;
+}

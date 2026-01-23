@@ -14,13 +14,13 @@ export const CartProvider = ({ children }) => {
 
   const addToCart = (travel) => {
     setCart(prev => {
-      if (prev.find(item => item.id === travel.id)) return prev;
+      if (prev.find(item => item._id === travel._id)) return prev;
       return [...prev, travel];
     });
   };
 
   const removeFromCart = (id) => {
-    setCart(prev => prev.filter(item => item.id !== id));
+    setCart(prev => prev.filter(item => item._id !== id));
   };
 
   return (

@@ -9,7 +9,7 @@ const PacksTravel = ({ travel }) => {
   return (
     <div className='pack-card'>
       <div className="pack-image">
-        <img src={travel.poster} alt={travel.name} />
+        <img src={travel.image} alt={travel.name} />
       </div>
       <div className="pack-content">
         <h3>{travel.name}</h3>

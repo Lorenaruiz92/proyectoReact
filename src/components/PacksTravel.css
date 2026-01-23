@@ -1,5 +1,5 @@
 .pack-card {
-  width: 250px;
+  width: 100%;
   border: 2px solid rgb(54, 54, 120);
   border-radius: 12px;
   overflow: hidden;
@@ -8,7 +8,7 @@
   transition: transform 0.2s, box-shadow 0.2s;
   display: flex;
   flex-direction: column;
-  margin: 10px;
+  /* margin: 10px; */
 }
 
 .pack-card:hover {

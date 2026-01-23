@@ -12,9 +12,11 @@ const Form = () => {
              password: '',
         }
     })
-    const onSubmit= (values) => {
-      console.log('Nuevo socio registrado', values);
-    }
+   const onSubmit = (values) => {
+    console.log(values);
+    alert("🎉 Gracias por registrarte en WildSoul");
+   };
+   
   return (
     <div className='form-container'>
 
@@ -79,7 +81,7 @@ const Form = () => {
           <label htmlFor='terms'>Acepto los términos y condiciones</label>
           {formState.errors.terms && <p>{formState.errors.terms.message}</p>}
           <br />
-        <button type='submit' disabled={!formState.isDirty}>Enviar</button>
+        <button type='submit'>Enviar</button>
       </form>
     </div>
   )
