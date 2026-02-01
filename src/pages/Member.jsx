@@ -1,13 +1,15 @@
 import React from 'react'
-import  Form  from '../components/form' 
+import  Register  from '../components/Register' 
+import Login from '../components/Login'
 import './Member.css'
 
 const Member = () => {
   return (
     <div className='member-container'>
-       <h2>Hazte Socio de WildSoul 🌍</h2>
-       <p>Recibirás ofertas, descuentos y viajes exclusivos.</p>
-     <Form />
+       <h2> Acceso miembros WildSoul🌍</h2>
+       <Login />
+       <p>¿Aún no estás registrado? Crea tu cuenta WildSoul</p>
+     <Register />
     </div>
   )
 }

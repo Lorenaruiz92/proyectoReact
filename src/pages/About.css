@@ -10,6 +10,7 @@
   font-size: 32px;
   margin-bottom: 10px;
   text-align: center;
+  font-style: italic;
   font-weight: bold;
   color: var(--secondary-color);
 }

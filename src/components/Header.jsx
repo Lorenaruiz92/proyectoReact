@@ -1,8 +1,9 @@
 import React from 'react'
 import { NavLink, useLocation, useNavigate} from 'react-router-dom'
 import CartIcon from './CartIcon'
-import SearchTravel from './searchTravel'
+import SearchTravel from './SearchTravel'
 import './Header.css'
+
 
 const Header = () => {
     const location = useLocation();
@@ -15,9 +16,12 @@ const Header = () => {
         <p>Un mundo por descubrir</p>
         </div>
           <nav>
-            <NavLink to="/travels">Viajes🛩️</NavLink>
-            <NavLink to="/about">Quiénes somos🏠</NavLink>
-            <NavLink to="/member">Socios📋</NavLink>
+            <NavLink to="/travels">Viajes</NavLink>
+            <NavLink to="/about">Conócenos</NavLink>
+            <NavLink to="/favorites">Favoritos</NavLink>
+            <NavLink to="/places">Emblemáticos</NavLink>
+            <br />
+            <NavLink to="/member">🙋‍♂️</NavLink>
             <CartIcon />
           </nav>
           {isHome && (

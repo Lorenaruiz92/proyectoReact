@@ -2,7 +2,6 @@
   max-width: 95%;
   margin: 10px auto;
   padding: 20px;
-  font-family: Arial, sans-serif;
   text-align: center;
 }
 
@@ -11,58 +10,39 @@
   font-weight: bold;
   font-style: italic;
   margin-bottom: 30px;
-  color:var(--secondary-color);
+  color: var(--secondary-color);
 }
 
 .travels-container ul {
-  list-style: none; 
+  list-style: none;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
 }
 
-.travels-container li {
-  display: flex;
-  flex-direction: column;
-}
-
-.travels-container li a {
-  text-decoration: none;
-  color: rgb(189, 219, 219);
-  display: block;
-}
-
-.travels-container li a:hover {
-  transform: scale(1.02);
-  transition: transform 0.2s;
-}
 .travel-card {
   position: relative;
 }
 
-.travel-actions {
+.admin-actions {
   display: flex;
   justify-content: center;
   gap: 12px;
   margin-top: 10px;
 }
 
-.travel-actions button {
+.admin-actions a,
+.admin-actions button {
   cursor: pointer;
   font-size: 20px;
   background: none;
   border: none;
 }
-/* .travel-actions {
-  display: flex;
-  gap: 10px;
-  margin-top: 5px;
+
+.admin-btn {
+  color: var(--primary-color);
+  font-weight: bold;
+  font-size: 21px;
 }
 
-.travel-actions button {
-  cursor: pointer;
-  font-size: 18px;
-  background: none;
-  border: none;
-} */

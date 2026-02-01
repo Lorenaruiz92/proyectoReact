@@ -1,7 +1,7 @@
 .header-container {
   width: 100%;
   padding: 20px 40px;
-  background: var(--background-color);
+  background-image: url("../assets/fondowild.webp");
   color: var(--light-color);
   position: relative; 
   display: flex;
@@ -37,7 +37,7 @@
 .header-container nav a {
   color: var(--light-color);
   text-decoration: none;
-  font-weight: 600;
+  font-weight: 400;
   transition: color 0.25s;
   font-size: 20px;
 }

@@ -1,16 +1,16 @@
 .search-container {
   max-width: 500px;
-  margin: 40px auto;
-  padding: 20px;
+  margin: 50px auto;
+  padding: 30px;
   font-family: Arial, sans-serif;
 }
 .search-container form {
   width: 100%;
 }
 .search-container fieldset {
-  border: 1px solid rgb(198, 197, 197);
   padding: 20px;
   border-radius: 10px;
+  border-style: none;
 }
 .search-container label {
   display: block;

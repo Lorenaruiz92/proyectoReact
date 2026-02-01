@@ -10,23 +10,29 @@ const navigate = useNavigate();
   const [travelId, setTravelId] = useState("");
   const [travels, setTravels] = useState([]);
 
-
-  useEffect(() => {
-    if (!continent) {
+useEffect(() => {
+  if (!continent) {
       setTravels([]);
       return;
     }
-  getTravels(continent).then (data => {
-    setTravels(data);
+  getTravels().then(data => {
+    const filtered = data.filter(
+      travel => travel.continent === continent
+    );
+    setTravels(filtered);
   });
-
 }, [continent]);
-    
       
   const handleSubmit = (e) => {
     e.preventDefault();
     if (!travelId) return;
-    navigate(`/travel/${travelId}`);
+    
+   const selectedTravel = travels.find(t => t._id === travelId);
+    if (!selectedTravel) return;
+
+    navigate (
+      `/travel/${travelId}`
+    );
   };
 
   return (

@@ -1,12 +1,8 @@
-import { createContext, useContext, useState, useEffect } from "react";
+import { useContext, useEffect } from "react";
+import { CartContext } from "../context/CartContext";
 
-const CartContext = createContext();
-
-export const CartProvider = ({ children }) => {
-  const [cart, setCart] = useState(() => {
-    const stored = localStorage.getItem("cart");
-    return stored ? JSON.parse(stored) : [];
-  });
+export const useCart = () => {
+  const { cart, setCart } = useContext(CartContext);
 
   useEffect(() => {
     localStorage.setItem("cart", JSON.stringify(cart));
@@ -23,13 +19,19 @@ export const CartProvider = ({ children }) => {
     setCart(prev => prev.filter(item => item._id !== id));
   };
 
-  return (
-    <CartContext.Provider value={{ cart, addToCart, removeFromCart }}>
-      {children}
-    </CartContext.Provider>
-  );
-};
+  const clearCart = () => {
+    setCart([]);
+  };
 
-export const useCart = () => {
-  return useContext(CartContext);
+  const checkout = () => {
+    alert("🧳 Viaje reservado con éxito");
+    clearCart();
+  };
+
+  return {
+    cart,
+    addToCart,
+    removeFromCart,
+    checkout
+  };
 };

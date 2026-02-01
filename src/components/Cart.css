@@ -1,10 +1,12 @@
 .cart-page {
-  padding: 20px;
+  padding: 40px;
   color: var(--secondary-color);
 }
 
 .cart-page p{
   color: var(--dark-color);
+  font-weight: bold;
+  font-size: 25px;
 }
 
 .cart-items {
@@ -23,17 +25,54 @@
   border-radius: 6px;
 }
 
-.cart-info h4 {
+.cart-message {
+ font-weight: bold;
+ font-size: 19px;
+ padding-top: 15px;
+ color: rgb(82, 5, 5);
+}
+
+.cart-info {
+  max-width: 600px;
+  margin: 2rem auto;
+  text-align: center;
+}
+
+.cart-info > div {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid rgb(231, 229, 229)
+}
+
+.cart-info h2 {
   margin: 0;
-  color: var(--primary-color);
+  color: var(--secondary-color);
 }
 
 .cart-info p {
   margin: 3px 0;
-  color: var(--dark-color);
+  color: var(--primary-color);
+  font-weight: bold;
+  font-size: 21px;
+  margin: 0;
+  text-align: left;
 }
 
-.cart-info button {
+.delete-btn {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  transform: scale(1.1);
+}
+
+.booking-btn {
   margin-top: 5px;
   background: var(--background-color);
   color: var(--light-color);
@@ -43,6 +82,8 @@
   cursor: pointer;
 }
 
-.cart-info button:hover {
-  background: rgb(210, 90, 90);
+.cart-info Link {
+  margin-top: 5px;
+  color: var(--primary-color);
+  font-weight: bold;
 }

@@ -1,23 +1,18 @@
-import React from "react";
-import {useCart} from "../hooks/useCart.jsx";
-import { useAuth } from "../hooks/useAuth.jsx";
+import { useCart } from "../hooks/useCart";
+import { useAuth } from "../hooks/useAuth";
 import { Link } from "react-router-dom";
 import "./Cart.css";
 
 const Cart = () => {
-  const { cart, removeFromCart } = useCart();
-  const { isAuthenticated } = useAuth();
+  const { cart, removeFromCart, checkout } = useCart();
+  const { user } = useAuth();
 
-  const handleReserve = () => {
-    alert("🧳 Viaje reservado con éxito");
-  };
-
-  if (!isAuthenticated) {
-  return <p>Debes iniciar sesión para reservar</p>;
-}
+  if (!user) {
+    return <p className="cart-message">Debes iniciar sesión para reservar</p>;
+  }
 
   if (cart.length === 0) {
-    return <p>El carrito está vacío</p>;
+    return <p className="cart-message">El carrito está vacío</p>;
   }
 
   return (
@@ -27,16 +22,20 @@ const Cart = () => {
       {cart.map(travel => (
         <div key={travel._id}>
           <p>{travel.name}</p>
-          <button onClick={() => removeFromCart(travel._id)}>
-            Eliminar
+          <button
+            className="delete-btn"
+            onClick={() => removeFromCart(travel._id)}
+          >
+            ❌
           </button>
         </div>
       ))}
-       <br/>
-      <button onClick={handleReserve}>
+
+      <br />
+      <button className="booking-btn" onClick={checkout}>
         Reservar viajes
       </button>
-       <br/>
+      <br />
       <Link to="/travels">Volver a viajes</Link>
     </div>
   );

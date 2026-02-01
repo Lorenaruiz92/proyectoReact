@@ -1,14 +1,8 @@
 .pack-card {
-  width: 100%;
-  border: 2px solid rgb(54, 54, 120);
-  border-radius: 12px;
-  overflow: hidden;
-  background: var(--light-color);
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  transition: transform 0.2s, box-shadow 0.2s;
-  display: flex;
-  flex-direction: column;
-  /* margin: 10px; */
+  background: white;
+  border-radius: 16px;
+  overflow: hidden; 
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
 }
 
 .pack-card:hover {
@@ -17,30 +11,65 @@
 
 .pack-image img {
   width: 100%;
-  height: 150px;
+  height: 240px;          
   object-fit: cover;
+  display: block;         
 }
 
 .pack-content {
-  padding: 10px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 5px;
+  padding: 1.4rem 1.2rem 1.6rem;
+  margin-top: 0.3rem;   
 }
 
 .pack-content h3 {
-  margin: 0 0 10px 0;
-  font-size: 18px;
+  margin-top: 0.6rem;
+  margin-bottom: 0.6rem;
+  font-weight: bold;
   color: var(--primary-color);
-  text-align: center;
 }
 
 .pack-content p {
-  margin: 4px 0;
-  font-size: 14px;
-  color: var(--dark-color);
+  margin: 0.3rem 0;
+  font-size: 0.95rem;
   font-weight: bold;
+  color: var(--dark-color);
 }
+
+.pack-actions {
+  margin-top: 1.2rem; 
+  display: flex;
+  gap: 0.6rem;
+  justify-content: center;
+}
+
+.pack-actions button {
+  background: none;
+  border: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.pack-actions button:hover {
+  transform: scale(1.2);
+}
+
+.favorite {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  opacity: 0.4;
+}
+
+.favorite-active {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: red;
+  opacity: 1;
+}
+
+
 
 

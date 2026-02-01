@@ -1,54 +1,106 @@
-# React + Vite
-WildSoul – Agencia de Viajes✈️
+🌍 WildSoul Travels ✈️
 
-WildSoul es una aplicación web desarrollada con React que permite explorar diferentes paquetes de viajes, añadirlos al carrito, eliminarlos y gestionar compras de forma sencilla y visual.  Muestra valoraciones y reseñas de los viajes y también un formulario en el cuál te puedes registrar.
+Proyecto final Full Stack.
 
-Tecnologías utilizadas ⚙️:
+La aplicación permite explorar viajes por continente, ver detalles de cada viaje, gestionar favoritos, añadir viajes a un carrito y realizar una reserva simulada. Incluye autenticación de usuarios y un panel básico de administración.
 
-- React
 
-- React Router Dom
 
-- Context API 
+🛠️ Tecnologías utilizadas
 
-- CSS personalizado
+ Frontend:
 
-- Vite 
+* React
+* React Router
+* Context API + Custom Hooks
+* CSS puro
 
- 
-Funcionalidades principales 📋:
+ Backend:
 
-Visualización de paquetes de viajes con imagen, precio y duración.
+* Node.js
+* Express
+* MongoDB + Mongoose
+* bcrypt (encriptación de contraseñas)
 
-Añadir viajes al carrito.
+ Otros:
 
-Eliminar elementos del carrito.
+* Cloudinary (gestión de imágenes)
+* LocalStorage (persistencia de carrito)
 
-Mensajes de confirmación al comprar o añadir.
 
-Navegación entre páginas (Viajes, información, Socios, Carrito…).
 
- 
-Instalación🔌:
+ Estructura del proyecto:
 
-Instala dependencias:
+
+frontend/
+ ├─ src/
+ │  ├─ components/
+ │  ├─ pages/
+ │  ├─ hooks/
+ │  ├─ context/
+ │  ├─ services/
+ │  └─ App.jsx
+
+backend/
+ ├─ controllers/
+ ├─ models/
+ ├─ routes/
+ ├─ config/
+ └─ index.js
+
+
+
+
+🔐 Autenticación:
+
+* Registro y login de usuarios
+* Contraseñas cifradas con bcrypt
+* Roles de usuario (user / admin)
+
+
+
+ Funcionalidades principales:
+
+* Búsqueda de viajes por continente
+* Visualización de detalles de un viaje
+* Gestión de favoritos
+* Carrito de viajes
+* Reserva simulada (checkout)
+* Persistencia del carrito con LocalStorage
+* Gestión de imágenes con Cloudinary
+
+
+
+ 🛒 Arquitectura del carrito (Context + Hook)
+
+CartProvider: almacena únicamente el estado del carrito
+useCart: encapsula toda la lógica (añadir, eliminar, reservar)
+
+Este enfoque sigue buenas prácticas y separación de responsabilidades.
+
+
+
+🚀 Instalación y ejecución
+
+ Backend:
 
 npm install
+npm start
 
 
-Inicia el proyecto:
+Frontend:
 
+npm install
 npm run dev
 
-Estructura básica del proyecto 📁:
-src/
- ├── assets/
- ├── components/
- ├── hooks/
- ├── pages/
- └── App.jsx
 
-👩‍💻 Autor:
 
-Lorena Ruiz – Proyecto académico de desarrollo full-stack (nº4).
 
+ 📌 Notas finales
+
+Proyecto desarrollado con fines educativos siguiendo una estructura clara, escalable y académicamente correcta.
+
+
+
+👩‍💻 Autor/a: Lorena Ruiz Lara
+📚 Curso: Desarrollo Web Full Stack
