@@ -30,7 +30,7 @@ const Places = () => {
         .map(p => p.country?.trim())
         .filter(Boolean)
     )
-  ];
+  ].sort((a, b) => a.localeCompare(b));
 
   const filteredPlaces = country
     ? places.filter(

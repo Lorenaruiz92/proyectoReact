@@ -9,11 +9,11 @@ import Favorites from './pages/Favorites.jsx'
 import Member from './pages/Member.jsx'
 import Places from './pages/Places.jsx'
 import NotFound from './pages/404.jsx'
-import Cart from './components/Cart.jsx'
-import Login from "./components/Login.jsx";
+import Cart from './components/Cart/Cart.jsx';
+import Login from "./components/Login/Login.jsx";
 import { CartProvider } from "./context/CartContext.jsx";
 import { AuthProvider } from "./hooks/useAuth.jsx";
-import TravelForm from './components/TravelForm.jsx'
+import TravelForm from './components/TravelForm/TravelForm.jsx'
 import React, { StrictMode } from 'react'
 
 

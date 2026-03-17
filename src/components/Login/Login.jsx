@@ -1,6 +1,6 @@
 import { useState } from "react";
-import { useAuth } from "../hooks/useAuth";
-import { loginRequest } from "../services/authService";
+import { useAuth } from "../../hooks/useAuth";
+import { loginRequest } from "../../services/authService";
 import "./Login.css";
 
 const Login = () => {
@@ -40,9 +40,11 @@ const Login = () => {
         <p>
           👋 Hola <strong>{user.name}</strong>
         </p>
+        {user.role === "admin" && (
         <p className={`role ${user.role}`}>
           Rol: {user.role.toUpperCase()}
         </p>
+        )}
         <button onClick={logout}>Cerrar sesión</button>
       </div>
     );

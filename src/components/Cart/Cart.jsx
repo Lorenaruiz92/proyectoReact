@@ -1,5 +1,5 @@
-import { useCart } from "../hooks/useCart";
-import { useAuth } from "../hooks/useAuth";
+import { useCart } from "../../hooks/useCart";
+import { useAuth } from "../../hooks/useAuth";
 import { Link } from "react-router-dom";
 import "./Cart.css";
 

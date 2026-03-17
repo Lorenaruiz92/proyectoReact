@@ -1,6 +1,6 @@
-import { useAuth } from "../hooks/useAuth";
-import { toggleFavorite } from "../services/favoriteService";
-import { useCart } from "../hooks/useCart";
+import { useAuth } from "../../hooks/useAuth";
+import { toggleFavorite } from "../../services/favoriteService";
+import { useCart } from "../../hooks/useCart";
 import { useNavigate } from "react-router-dom";
 import "./PacksTravel.css"
 

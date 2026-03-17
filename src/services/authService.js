@@ -1,7 +1,7 @@
-const API_URL = "http://localhost:5000/auth/login";
+const API_URL = "http://localhost:5000";
 
 export const loginRequest = async (data) => {
-  const res = await fetch(API_URL, {
+  const res = await fetch(`${API_URL}/auth/login`, {
     method: "POST",
     headers: {
       "Content-Type": "application/json"
@@ -13,6 +13,9 @@ export const loginRequest = async (data) => {
     throw new Error("Login incorrecto");
   }
 
-  return await res.json();
-};
+  const result = await res.json();
 
+  localStorage.setItem("token", result.token);
+
+  return result;
+};

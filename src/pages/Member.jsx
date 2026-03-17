@@ -1,6 +1,6 @@
 import React from 'react'
-import  Register  from '../components/Register' 
-import Login from '../components/Login'
+import  Register  from '../components/Register/Register.jsx';
+import Login from '../components/Login/Login.jsx';
 import './Member.css'
 
 const Member = () => {

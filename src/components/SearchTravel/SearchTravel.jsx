@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
-import { getTravels } from "../services/travelService";
+import { getTravels } from "../../services/travelService";
 import "./SearchTravel.css";
 
 const SearchTravel = () => {
@@ -19,7 +19,8 @@ useEffect(() => {
     const filtered = data.filter(
       travel => travel.continent === continent
     );
-    setTravels(filtered);
+    const sorted = filtered.sort((a, b) => a.name.localeCompare(b.name));
+    setTravels(sorted);
   });
 }, [continent]);
       

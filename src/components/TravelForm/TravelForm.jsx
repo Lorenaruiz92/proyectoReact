@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { createTravel, updateTravel, getTravelById } from "../services/travelService";
+import { createTravel, updateTravel, getTravelById } from "../../services/travelService";
 import { useNavigate, useParams } from "react-router-dom";
 import "./TravelForm.css"
 

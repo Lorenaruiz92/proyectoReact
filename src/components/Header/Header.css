@@ -1,7 +1,10 @@
 .header-container {
   width: 100%;
   padding: 20px 40px;
-  background-image: url("../assets/fondowild.webp");
+  background-image: url("../../assets/fondowild.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
   color: var(--light-color);
   position: relative; 
   display: flex;

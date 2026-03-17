@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { getTravels, deleteTravel } from "../services/travelService";
-import PacksTravel from "../components/PacksTravel";
+import PacksTravel from "../components/PacksTravel/PacksTravel.jsx";
 import { useAuth } from "../hooks/useAuth";
 import "./Travels.css";
 

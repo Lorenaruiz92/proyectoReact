@@ -1,10 +1,8 @@
 import React from 'react'
 import { NavLink, useLocation, useNavigate} from 'react-router-dom'
-import CartIcon from './CartIcon'
-import SearchTravel from './SearchTravel'
+import CartIcon from '../CartIcon/CartIcon.jsx';
+import SearchTravel from '../SearchTravel/SearchTravel.jsx';
 import './Header.css'
-
-
 const Header = () => {
     const location = useLocation();
     const navigate = useNavigate();
